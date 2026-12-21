@@ -1,0 +1,65 @@
+{
+  "name": "Catppuccin Frappé",
+  "base": "dusk",
+  "dark": true,
+  "tintedTab": false,
+  "colors": {
+    "frame": "#232634",
+    "card": "#303446",
+    "popup": "#414559",
+    "text": "#C6D0F5",
+    "textMuted": "#A5ADCE",
+    "textDim": "#737994",
+    "accent": "#CA9EE6",
+    "accentFill": "#BABBF1",
+    "selection": "#51576D",
+    "error": "#E78284",
+    "warning": "#E5C890",
+    "gutter": {
+      "normal": "#737994",
+      "current": "#C6D0F5"
+    },
+    "git": {
+      "modified": "#8CAAEE",
+      "added": "#A6D189",
+      "deleted": "#E78284",
+      "conflict": "#EF9F76",
+      "untracked": "#A6D189"
+    },
+    "diff": {
+      "modified": "#8CAAEE",
+      "added": "#A6D189",
+      "deleted": "#E78284"
+    },
+    "syntax": {
+      "text": "#C6D0F5",
+      "keyword": "#CA9EE6",
+      "type": "#E5C890",
+      "string": "#A6D189",
+      "number": "#EF9F76",
+      "comment": "#949CBB",
+      "function": "#8CAAEE",
+      "decorator": "#81C8BE",
+      "property": "#BABBF1",
+      "interpolation": "#99D1DB"
+    },
+    "ansi": {
+      "black": "#51576D",
+      "red": "#E78284",
+      "green": "#A6D189",
+      "yellow": "#E5C890",
+      "blue": "#8CAAEE",
+      "magenta": "#CA9EE6",
+      "cyan": "#81C8BE",
+      "white": "#B5BFE2",
+      "brightBlack": "#626880",
+      "brightRed": "#E78284",
+      "brightGreen": "#A6D189",
+      "brightYellow": "#E5C890",
+      "brightBlue": "#8CAAEE",
+      "brightMagenta": "#CA9EE6",
+      "brightCyan": "#81C8BE",
+      "brightWhite": "#A5ADCE"
+    }
+  }
+}

@@ -54,6 +54,17 @@ $XDG_CONFIG_HOME/winc/themes/catppuccin_mocha.json
 2. 保存主题文件后 winc 会立即重新加载；若未生效，可重启 winc。
 3. 打开「设置 → 外观 → 深色主题」，选择 **Catppuccin Mocha**。
 
+## 其他 Catppuccin 风味
+
+同一主题目录下还提供另外三种风味：
+
+| 风味 | 文件名 | 模式 | 选择位置 |
+| --- | --- | --- | --- |
+| Mocha | `catppuccin_mocha.json` | 深色 | 外观 → 深色主题 |
+| Macchiato | `catppuccin_macchiato.json` | 深色 | 外观 → 深色主题 |
+| Frappé | `catppuccin_frappe.json` | 深色 | 外观 → 深色主题 |
+| Latte | `catppuccin_latte.json` | 浅色（base：`winc-day`） | 外观 → 浅色主题 |
+
 ## 说明
 
 - `%APPDATA%` 在 Windows 上通常等于 `C:\Users\<用户名>\AppData\Roaming`。
