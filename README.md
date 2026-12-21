@@ -4,7 +4,21 @@
 
 ## 效果预览
 
-![Catppuccin Mocha 主题效果](capture.png)
+Catppuccin Mocha
+
+![Catppuccin Mocha 主题效果](catppuccin_mocha.png)
+
+Catppuccin Macchiato
+
+![Catppuccin Macchiato 主题效果](catppuccin_macchiato.png)
+
+Catppuccin Frappé
+
+![Catppuccin Frappé 主题效果](catppuccin_frappe.png)
+
+Catppuccin Latte
+
+![Catppuccin Latte 主题效果](catppuccin_latte.png)
 
 ## Windows
 
